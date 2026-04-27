@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: talon-hub-backend
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 5001
+      - key: FRONTEND_URL
+        scope: all
+        value: https://www.magicpatterns.com
+      - key: PORTPRO_API_KEY
+        scope: all
+      - key: PORTPRO_API_URL
+        value: https://api.axle.network
+      - key: SAMSARA_ACCESS_TOKEN
+        scope: all
+      - key: SAMSARA_API_URL
+        value: https://api.samsara.com/v1
+      - key: GOOGLE_CHAT_WEBHOOK_URL
+        scope: all
